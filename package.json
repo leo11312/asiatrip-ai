@@ -1,0 +1,14 @@
+{
+  "name": "asiatrip-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AsiaTrip AI - Asian travel and accommodation discovery demo",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
